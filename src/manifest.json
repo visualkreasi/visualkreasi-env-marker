@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extName__",
+  "short_name": "__MSG_extShortName__",
+  "description": "__MSG_extDescription__",
+  "version": "1.0.0",
+  "default_locale": "en",
+  "minimum_chrome_version": "116",
+  "homepage_url": "https://visualkreasi.com/",
+  "permissions": [
+    "storage",
+    "scripting",
+    "activeTab",
+    "declarativeContent"
+  ],
+  "optional_host_permissions": [
+    "*://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "__MSG_extTitle__",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/default-16.png",
+      "32": "icons/default-32.png"
+    }
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "icons": {
+    "16": "icons/default-16.png",
+    "32": "icons/default-32.png",
+    "48": "icons/default-48.png",
+    "128": "icons/default-128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; connect-src 'self'"
+  }
+}
