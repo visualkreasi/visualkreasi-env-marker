@@ -3,6 +3,13 @@
 Text to paste into the Chrome Web Store developer dashboard. Publish from the Visual Kreasi
 developer account, so the store shows Visual Kreasi as the publisher.
 
+## Before submitting
+
+1. In the developer dashboard, under Account, set the publisher display name to `Visual Kreasi`
+   and verify the contact email. The display name is shown on the store page.
+2. The privacy policy URL below points to the `main` branch. Merge the release into `main` first
+   and check that the URL opens (HTTP 200) before submitting.
+
 ## Package
 
 `bash tools/package.sh` builds `dist/visualkreasi-env-marker-<version>.zip`. Upload that file.
